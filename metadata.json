@@ -1,0 +1,8 @@
+{
+  "name": "Atelier Couture Amel",
+  "description": "Atelier spécialisé dans la confection et la production de vêtements en série à Ouled Yaich, Blida — ورشة أمل للخياطة والإنتاج بالجملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

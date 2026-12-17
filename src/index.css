@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #C5AD82;
+  --color-accent-dark: #89744E;
+  --color-champagne-tint: #FFEFD6;
+
+  --color-light-primary: #0D0C0A;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #242220;
+  --color-light-on-primary-container: #E7E1DE;
+
+  --color-light-secondary: #6C5C48;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F6DFC6;
+  --color-light-on-secondary-container: #3B2E1D;
+
+  --color-light-tertiary: #89744E;
+  --color-light-on-tertiary: #060606;
+  --color-light-tertiary-container: #FFEFD6;
+  --color-light-on-tertiary-container: #3D2E0E;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FCF9F4;
+  --color-light-on-background: #1C1C19;
+  --color-light-surface: #FCF9F4;
+  --color-light-surface-dim: #DCDAD5;
+  --color-light-surface-bright: #FCF9F4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3EE;
+  --color-light-surface-container: #F0EDE9;
+  --color-light-surface-container-high: #EBE8E3;
+  --color-light-surface-container-highest: #E5E2DD;
+  --color-light-on-surface: #1C1C19;
+  --color-light-surface-variant: #EAE1D8;
+  --color-light-on-surface-variant: #4B4640;
+  --color-light-outline: #7D766F;
+  --color-light-outline-variant: #CEC5BD;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Lato", sans-serif;
+  --font-body: "Lato", sans-serif;
+  --font-label: "Lato", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-section-lg: 96px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FCF9F4;
+    color: #1C1C19;
+  }
+
+  [dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Lato", sans-serif;
+  }
+
+  [dir="rtl"] .font-headline,
+  [dir="rtl"] .font-display {
+    font-family: "Amiri", "IBM Plex Sans Arabic", serif;
+  }
+
+  [dir="ltr"] .font-headline,
+  [dir="ltr"] .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  [dir="ltr"] body {
+    font-family: "Lato", sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
